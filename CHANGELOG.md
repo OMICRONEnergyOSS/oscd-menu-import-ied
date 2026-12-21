@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.2](https://github.com/OMICRONEnergyOSS/oscd-menu-import-ied/compare/oscd-menu-import-ied-v0.0.1...oscd-menu-import-ied-v0.0.2) (2026-12-21)
+
+
+### Features
+
+* ux rework planning ([cf6bed9](https://github.com/OMICRONEnergyOSS/oscd-menu-import-ied/commit/cf6bed90d72c00efeddd5ba6a31169c217077653))
+
 ## 0.0.1 (2026-11-17)
 
 
